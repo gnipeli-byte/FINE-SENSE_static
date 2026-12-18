@@ -1,0 +1,53 @@
+/* Hair Menu: restrained typography and category-by-category price lists. */
+.menu-wrap { width: 80%; max-width: 1040px; margin-inline: auto; }
+.subpage-nav { justify-content: center; padding: 12px 4.4% 24px; border-bottom: 1px solid var(--line); }
+.menu-page-heading { position: relative; padding: 36px 0 24px; text-align: center; }
+.breadcrumbs { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; color: var(--muted); font-size: 10px; text-align: left; }
+.breadcrumbs a:hover { text-decoration: underline; }
+.menu-page-heading h1 { margin: 16px 0 22px; font: 400 26px/1.3 var(--sans); letter-spacing: .02em; }
+.menu-intro { font-size: 12px; line-height: 2.4; letter-spacing: .05em; color: var(--muted); }
+.category-nav { flex-wrap: wrap; justify-content: center; gap: 12px 30px; margin-top: 26px; }
+.category-nav a { font: 12px var(--sans); padding: 9px 0; }
+.price-legend { text-align: right; margin-top: 24px; font-size: 10px; color: var(--muted); }
+.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 36px 64px; padding-bottom: 70px; }
+.service-category { min-width: 0; border-top: 1px solid var(--line); padding: 24px 0 0; }
+.service-heading { margin-bottom: 24px; }
+.service-heading h2 { font: 400 23px/1.3 var(--sans); letter-spacing: -.02em; margin-top: 10px; }
+.service-heading h2 span { display: inline; font-size: 17px; color: var(--muted); }
+.service-heading p { font-size: 10px; letter-spacing: .04em; color: var(--muted); margin-top: 9px; }
+.service-list { margin: 0; }
+.service-list > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 18px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.service-list > div:first-child { padding-top: 0; }
+.service-list > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.service-list dt { font-size: 13px; line-height: 1.7; letter-spacing: .04em; }
+.service-list dt span { display: block; font-size: 10px; line-height: 1.9; color: var(--muted); letter-spacing: .025em; margin-top: 5px; }
+.service-list dd { margin: 0; font-size: 16px; font-weight: 400; font-variant-numeric: tabular-nums; letter-spacing: .025em; white-space: nowrap; }
+.menu-guidance { grid-column: 1 / -1; background: #eeeee7; padding: 28px 32px; margin-block: 30px 22px; }
+.menu-guidance h2 { font: 400 15px var(--sans); letter-spacing: .08em; }
+.menu-guidance ul { padding-left: 1.3em; margin: 20px 0; }
+.menu-guidance li { font-size: 11px; line-height: 2.2; color: var(--muted); margin: 10px 0; padding-left: 4px; }
+.combination-note { border-top: 1px solid #d5d7cb; padding-top: 18px; font-size: 11px; line-height: 2.2; }
+.combination-note strong { font-weight: 400; white-space: nowrap; }
+@media (max-width: 800px) {
+  .menu-wrap { width: 84%; }
+  .subpage-nav { flex-wrap: wrap; gap: 10px 22px; padding-bottom: 20px; }
+  .menu-page-heading { padding-top: 30px; }
+  .breadcrumbs { margin-bottom: 28px; }
+  .menu-page-heading h1 { font-size: 24px; }
+  .category-nav { gap: 10px 20px; margin-top: 30px; }
+  .service-category { padding-top: 24px; }
+  .service-heading h2 { font-size: 23px; margin-top: 10px; }
+  .service-heading h2 span { font-size: 17px; }
+  .service-heading p { margin-top: 10px; }
+  .menu-guidance { padding: 25px; }
+  .services { gap: 32px; padding-bottom: 60px; }
+}
+@media (width < 600px) {
+  .services { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .service-list > div { gap: 16px; }
+  .service-list dt { font-size: 13px; }
+  .service-list dd { font-size: 16px; }
+  .menu-guidance { padding: 22px 20px; }
+}

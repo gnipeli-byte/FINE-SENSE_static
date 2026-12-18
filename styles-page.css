@@ -1,0 +1,23 @@
+/* Styles archive: small, evenly spaced portraits and an enlarged detail view. */
+.subpage-nav { justify-content: center; padding: 12px 4.4% 24px; border-bottom: 1px solid var(--line); }
+.gallery-width, .style-page .styles-gallery { width: 74%; max-width: 960px; margin-inline: auto; }
+.gallery-heading { padding: 36px 0 52px; text-align: center; }
+.gallery-breadcrumb { display: flex; gap: 14px; margin-bottom: 30px; color: var(--muted); font-size: 10px; text-align: left; }
+.gallery-breadcrumb a:hover { text-decoration: underline; }
+.gallery-heading h1 { font: 400 26px/1.3 var(--sans); letter-spacing: .02em; }
+.style-page .style-grid { gap: 48px 28px; }
+.style-page .style-grid .style-image,
+.style-page .style-grid figcaption { width: 88%; }
+.style-page .style-grid figcaption { margin-top: 16px; }
+.style-page .style-grid figcaption h3 { font-size: 13px; line-height: 1.6; }
+.style-page .style-grid figcaption p { font-size: 10px; }
+@media (max-width: 800px) {
+  .subpage-nav { flex-wrap: wrap; gap: 10px 22px; padding-bottom: 20px; }
+  .gallery-width, .style-page .styles-gallery { width: 84%; }
+  .gallery-heading { padding: 30px 0 36px; }
+  .style-page .style-grid { gap: 32px 24px; }
+}
+@media (max-width: 480px) {
+  .style-page .style-grid { gap: 32px 20px; }
+  .style-page .style-grid figcaption { margin-top: 12px; }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "project_root": "C:/Users/sumbo/Documents/ChatGPT/静的HTMLからWordPress化",
+  "pc_width": 1920,
+  "sp_width": 900,
+  "quality": 80,
+  "images": [
+    {
+      "original": "C:/Users/sumbo/Documents/ChatGPT/静的HTMLからWordPress化/assets/salon-hero.png",
+      "original_relative": "assets/salon-hero.png",
+      "original_width": 1672,
+      "original_height": 941,
+      "upscaled_for_pc": true,
+      "upscaled_for_sp": false,
+      "stem": "salon-hero",
+      "pc_webp": "assets/salon-hero-pc.webp",
+      "sp_webp": "assets/salon-hero-sp.webp",
+      "pc_jpg": "assets/salon-hero-pc.jpg",
+      "pc_width": 1920,
+      "pc_height": 1081,
+      "sp_width": 900,
+      "sp_height": 507,
+      "outputs": [
+        {
+          "path": "C:/Users/sumbo/Documents/ChatGPT/静的HTMLからWordPress化/assets/salon-hero-pc.webp",
+          "format": "WEBP",
+          "width": 1920,
+          "height": 1081,
+          "bytes": 143550
+        },
+        {
+          "path": "C:/Users/sumbo/Documents/ChatGPT/静的HTMLからWordPress化/assets/salon-hero-sp.webp",
+          "format": "WEBP",
+          "width": 900,
+          "height": 507,
+          "bytes": 51394
+        },
+        {
+          "path": "C:/Users/sumbo/Documents/ChatGPT/静的HTMLからWordPress化/assets/salon-hero-pc.jpg",
+          "format": "JPEG",
+          "width": 1920,
+          "height": 1081,
+          "bytes": 247666
+        }
+      ]
+    }
+  ],
+  "archive_directory": "C:/Users/sumbo/.codex/visualizations/2026/12/15/01a2788f-2305-7e52-a669-c1b9291eb237/salon-image-optimization/originals-source"
+}

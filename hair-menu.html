@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="FINE SENSEのヘアメニュー。カット7,500円。カラー、パーマ、トリートメントなど、一人ひとりの髪に合わせた施術をご提案します。"
+    />
+    <title>Hair Menu — FINE SENSE</title>
+    <!-- OGP: 公開時に og:image / twitter:image を絶対URLへ変更し、og:url を追加してください。 -->
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FINE SENSE" />
+    <meta property="og:title" content="Hair Menu — FINE SENSE" />
+    <meta property="og:description" content="FINE SENSEのヘアメニュー。カット7,500円。カラー、パーマ、トリートメントなど、一人ひとりの髪に合わせた施術をご提案します。" />
+    <meta property="og:image" content="assets/ogp-salon.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="自然光が差し込むFINE SENSEの店内" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hair Menu — FINE SENSE" />
+    <meta name="twitter:description" content="FINE SENSEのヘアメニュー。カット7,500円。カラー、パーマ、トリートメントなど、一人ひとりの髪に合わせた施術をご提案します。" />
+    <meta name="twitter:image" content="assets/ogp-salon.jpg" />
+    <meta name="twitter:image:alt" content="自然光が差し込むFINE SENSEの店内" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/titillium-web-latin-400.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="stylesheet" href="hair-menu.min.css" />
+  </head>
+  <body id="top" class="menu-page">
+    <a class="skip" href="#main">本文へ移動</a>
+    <header>
+      <a class="logo" href="index.html"
+        ><span>FINE SE</span><span id="logo-n">N</span><span>SE</span
+        ><small>HAIR SALON · JINNAN, SHIBUYA</small></a
+      >
+      <p class="header-tagline">YOUR HAIR, YOUR SENSE.</p>
+    </header>
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="メニューを開く"
+      aria-expanded="false"
+      aria-haspopup="dialog"
+      aria-controls="mobile-menu"
+      hidden
+    >
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav class="subpage-nav site-nav" aria-label="メインナビゲーション">
+      <a href="index.html">Top</a>
+      <a href="index.html#styles">Styles</a>
+      <a href="index.html#staff">Staff</a>
+      <a href="hair-menu.html" aria-current="page">Hair Menu</a>
+      <a href="index.html#news">News</a>
+      <a href="index.html#access">Access</a>
+    </nav>
+    <main id="main">
+      <div class="menu-page-heading menu-wrap">
+        <p class="breadcrumbs">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>Hair
+          Menu
+        </p>
+        <h1>Hair Menu</h1>
+        <p class="menu-intro">
+          髪質や骨格、日々のスタイリングまで。<br />一人ひとりに合うかたちとケアを、ご相談しながら。
+        </p>
+        <nav class="category-nav" aria-label="メニューのカテゴリ">
+          <a href="#cut">Cut</a><a href="#color">Color</a
+          ><a href="#perm">Perm / Straight</a><a href="#care">Treatment / Spa</a
+          ><a href="#styling">Styling</a>
+        </nav>
+        <p class="price-legend">表示価格はすべて税込です。</p>
+      </div>
+
+      <div class="menu-wrap services">
+        <section class="service-category" id="cut" aria-labelledby="cut-title">
+          <div class="service-heading">
+            <span class="eyebrow">01</span>
+            <h2 id="cut-title">Cut</h2>
+            <p>シャンプー・ブロー込み</p>
+          </div>
+          <dl class="service-list">
+            <div>
+              <dt>
+                カット<span
+                  >髪質や骨格を見極め、伸びてからも扱いやすいスタイルに。</span
+                >
+              </dt>
+              <dd>¥7,500</dd>
+            </div>
+            <div>
+              <dt>
+                学生カット<span
+                  >大学生・専門学生まで。シャンプー・ブロー込み。</span
+                >
+              </dt>
+              <dd>¥6,000</dd>
+            </div>
+            <div>
+              <dt>
+                前髪カット<span
+                  >顔まわりの印象を整える、メンテナンスカット。</span
+                >
+              </dt>
+              <dd>¥1,500</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section
+          class="service-category"
+          id="color"
+          aria-labelledby="color-title"
+        >
+          <div class="service-heading">
+            <span class="eyebrow">02</span>
+            <h2 id="color-title">Color</h2>
+            <p>カット別</p>
+          </div>
+          <dl class="service-list">
+            <div>
+              <dt>
+                カラー<span
+                  >肌の色や服の好みに合わせた、自然になじむ色味をご提案。</span
+                >
+              </dt>
+              <dd>¥8,000〜</dd>
+            </div>
+            <div>
+              <dt>
+                リタッチカラー<span
+                  >伸びてきた根元のカラー。根元3cm以内が対象です。</span
+                >
+              </dt>
+              <dd>¥6,500</dd>
+            </div>
+            <div>
+              <dt>
+                ハイライト<span
+                  >髪の動きや立体感を引き立てる、さりげないアクセント。</span
+                >
+              </dt>
+              <dd>¥4,500〜</dd>
+            </div>
+            <div>
+              <dt>
+                ダブルカラー<span
+                  >ブリーチ1回＋カラー。追加ブリーチは1回につき8,000円〜。</span
+                >
+              </dt>
+              <dd>¥15,000〜</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section
+          class="service-category"
+          id="perm"
+          aria-labelledby="perm-title"
+        >
+          <div class="service-heading">
+            <span class="eyebrow">03</span>
+            <h2 id="perm-title">Perm <span>/ Straight</span></h2>
+            <p>カット別</p>
+          </div>
+          <dl class="service-list">
+            <div>
+              <dt>
+                パーマ<span
+                  >やわらかな動きと、毎朝のスタイリングのしやすさを。</span
+                >
+              </dt>
+              <dd>¥8,500〜</dd>
+            </div>
+            <div>
+              <dt>
+                ポイントパーマ<span
+                  >前髪やトップなど、必要な部分に動きやボリュームを。</span
+                >
+              </dt>
+              <dd>¥4,000〜</dd>
+            </div>
+            <div>
+              <dt>
+                デジタルパーマ<span
+                  >髪の状態に合わせて、乾かしたときに出るカールをつくります。</span
+                >
+              </dt>
+              <dd>¥12,000〜</dd>
+            </div>
+            <div>
+              <dt>
+                ストレート<span
+                  >髪のくせを整え、自然なまとまりと手触りに。</span
+                >
+              </dt>
+              <dd>¥15,000〜</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section
+          class="service-category"
+          id="care"
+          aria-labelledby="care-title"
+        >
+          <div class="service-heading">
+            <span class="eyebrow">04</span>
+            <h2 id="care-title">Treatment <span>/ Spa</span></h2>
+            <p>カット別</p>
+          </div>
+          <dl class="service-list">
+            <div>
+              <dt>
+                トリートメント<span
+                  >乾燥やダメージなど、今の髪に必要なケアを選びます。</span
+                >
+              </dt>
+              <dd>¥4,000</dd>
+            </div>
+            <div>
+              <dt>
+                集中ケアトリートメント<span
+                  >髪の状態に合わせて工程を重ねる、じっくりとした集中ケア。</span
+                >
+              </dt>
+              <dd>¥6,000</dd>
+            </div>
+            <div>
+              <dt>
+                ヘッドスパ<span
+                  >頭皮をすっきり整える、約30分のリラックスメニュー。</span
+                >
+              </dt>
+              <dd>¥4,500</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section
+          class="service-category"
+          id="styling"
+          aria-labelledby="styling-title"
+        >
+          <div class="service-heading">
+            <span class="eyebrow">05</span>
+            <h2 id="styling-title">Styling</h2>
+            <p>カット別</p>
+          </div>
+          <dl class="service-list">
+            <div>
+              <dt>
+                シャンプー・ブロー<span
+                  >シャンプーから、いつもの髪の仕上げまで。</span
+                >
+              </dt>
+              <dd>¥3,000</dd>
+            </div>
+            <div>
+              <dt>
+                ヘアセット<span
+                  >お出かけや特別な日に。アップ・ダウンともにご相談ください。</span
+                >
+              </dt>
+              <dd>¥4,500〜</dd>
+            </div>
+          </dl>
+        </section>
+
+        <aside class="menu-guidance" aria-labelledby="guidance-title">
+          <h2 id="guidance-title">ご予約の前に</h2>
+          <ul>
+            <li>
+              カラー・パーマ・トリートメント・スパをカットなしでご利用の場合は、別途シャンプー・ブロー代2,000円を頂戴します。複数メニューを組み合わせても追加は1回分です。
+            </li>
+            <li>
+              カラー・パーマ・ストレートは、髪の長さにより鎖骨下＋1,000円、胸下＋2,000円を頂戴します。
+            </li>
+            <li>
+              「〜」のメニューは、施術範囲や髪の状態により料金が変わります。施術前に料金をご案内します。
+            </li>
+            <li>
+              前髪カット、シャンプー・ブロー、ヘアセットは表示料金でご利用いただけます。
+            </li>
+          </ul>
+          <p class="combination-note">
+            組み合わせの目安：カット＋カラー <strong>¥15,500〜</strong> ／
+            カット＋パーマ <strong>¥16,000〜</strong
+            ><br />※ロング料金などの追加がない場合。
+          </p>
+        </aside>
+      </div>
+
+      <section class="reservation reservation-photo" id="reservation">
+        <div class="wrap reservation-inner">
+          <div>
+            <span class="eyebrow">YOUR HAIR, YOUR SENSE</span>
+            <h2>髪を整える、ひとときを。</h2>
+            <p>メニューに迷われている方も、まずはお気軽にご相談ください。</p>
+          </div>
+          <div class="reservation-actions">
+            <button class="reserve" type="button" id="open-reservation">
+              RESERVE <span aria-hidden="true">↗</span></button
+            ><a class="tel" href="tel:0300000000"
+              ><small>TEL.</small> 03-0000-0000</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="logo" href="index.html"
+        >FINE SENSE<small>HAIR SALON · JINNAN, SHIBUYA</small></a
+      >
+      <p>
+        架空サロンのデザインサンプルです。<br />電話番号・スタッフ・料金・営業情報はすべて仮の内容です。
+        <span class="photo-credit"
+          >Photos by Nataliya Vaitkevich, Neriman Ozaydin, Fokrul Bhuiyan via
+          Pexels</span
+        >
+      </p>
+      <small>© FINE SENSE</small
+      ><a class="back-top" href="#top" aria-label="ページの先頭へ">↑</a>
+    </footer>
+    <dialog id="reservation-dialog" aria-labelledby="reservation-title">
+      <button class="dialog-close" type="button" aria-label="閉じる">×</button
+      ><span class="eyebrow">FINE SENSE</span>
+      <h2 id="reservation-title">Reservation</h2>
+      <p>ご予約ページのプレビューです。</p>
+      <p>
+        本サイトは架空のサロンのため、<br />実際のご予約は受け付けていません。
+      </p>
+      <button class="dialog-back" type="button">
+        閉じる <span aria-hidden="true">↗</span>
+      </button>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
