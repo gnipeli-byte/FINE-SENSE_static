@@ -23,4 +23,4 @@
 
 ### OGPの公開時設定
 
-店内画像の共有用画像は `assets/ogp-salon.jpg`（1200×630px）です。3ページにOGPとXカードのメタ情報を設定しています。公開URLは未確定のため、公開前に各HTMLの `og:image` と `twitter:image` を画像の絶対URLへ変更し、ページ固有の絶対URLを `og:url` に追加してください。ローカルの127.0.0.1やファイルURLではSNSから画像を取得できません。
+店内画像の共有用画像は `assets/ogp-salon.jpg`（1200×630px）です。3ページにOGPとXカードのメタ情報を設定しています。公開先は https://gnipeli-byte.github.io/FINE-SENSE_static/ です。OGP画像は絶対URLに設定し、`og:url` とcanonicalは各ページの公開URLに設定しています。ファビコンは `assets/favicon.svg` と `assets/favicon.ico` を使用します。ローカルの127.0.0.1やファイルURLではSNSから画像を取得できません。
