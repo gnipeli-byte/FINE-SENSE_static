@@ -221,6 +221,7 @@ html:has(#mobile-menu[open]) {
   height: 100%;
   opacity: 0;
   transition: opacity 1s ease;
+  will-change: opacity;
 }
 .hero-slide > img {
   height: 100%;
